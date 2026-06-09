@@ -1,0 +1,1 @@
+enum TaskEnum { Completed, Pending }
